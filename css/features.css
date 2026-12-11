@@ -70,3 +70,9 @@
     line-height: 1.2;
   }
 }
+
+@media (max-width: 1157px) {
+  .features-item-text {
+    font-weight: 500;
+  }
+}
