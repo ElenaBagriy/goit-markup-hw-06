@@ -49,40 +49,6 @@
   }
 }
 
-.modal-close-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: absolute;
-  top: 24px;
-  right: 24px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  border: 1px solid rgba(46, 47, 66, 0.4);
-  background-color: var(--accent-subtle-color);
-  transition:
-    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
-    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.close-icon {
-  fill: currentColor;
-  color: var(--contrast-high-color);
-  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.modal-close-button:hover .close-icon,
-.modal-close-button:focus .close-icon {
-  color: var(--surface-primary-color);
-}
-
-.modal-close-button:hover,
-.modal-close-button:focus {
-  background-color: var(--brand-pressed-color);
-  border-color: var(--brand-pressed-color);
-}
-
 .modal-text {
   font-weight: 500;
   font-size: 16px;
