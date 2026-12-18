@@ -16,7 +16,7 @@
   align-items: center;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1157px) {
   .footer-container {
     flex-direction: row;
     flex-wrap: wrap;
@@ -29,7 +29,12 @@
 
 @media (min-width: 1158px) {
   .footer-container {
-    padding: 0 15px;
+    flex-direction: row;
+    column-gap: 24px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 0;
+    padding-right: 0;
     flex-wrap: nowrap;
     gap: 0;
   }
